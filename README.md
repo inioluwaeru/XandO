@@ -9,7 +9,7 @@ The Tech Stack
 
     Communication: WebSockets for real-time, bi-directional updates.
 
-🏗️ Project Structure
+Project Structure
 
 The project is organized as a monorepo for ease of development:
 Plaintext
